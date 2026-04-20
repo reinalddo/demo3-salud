@@ -1,0 +1,182 @@
+{
+  "pageTitle": "Inicio - Terapia Celular Peru",
+  "hero": {
+    "slides": [
+      {
+        "badge": "Terapia celular y medicina regenerativa",
+        "titulo": "MEDICINA\nREGENERATIVA",
+        "texto": "Usamos celulas madre, biomateriales y terapias biologicas para reparar tejidos danados por el envejecimiento, las lesiones y las enfermedades.",
+        "botonPrimario": {
+          "texto": "Mas informacion",
+          "href": "servicios",
+          "target": "_self",
+          "title": "Ver servicios"
+        },
+        "botonSecundario": {
+          "texto": "Agendar cita",
+          "tipo": "whatsapp",
+          "mensaje": "Hola, quiero agendar una cita de medicina regenerativa.",
+          "target": "_blank",
+          "title": "Escribir por WhatsApp"
+        },
+        "imagen": {
+          "url": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1100&q=80",
+          "alt": "Medico especialista en medicina regenerativa"
+        }
+      },
+      {
+        "badge": "Diagnostico y acompanamiento",
+        "titulo": "SALUD\nPERSONALIZADA",
+        "texto": "Acompanamos cada proceso con una valoracion integral, tecnologias modernas y un plan medico hecho a tu medida.",
+        "botonPrimario": {
+          "texto": "Conocenos",
+          "href": "nosotros",
+          "target": "_self",
+          "title": "Ir a nosotros"
+        },
+        "botonSecundario": {
+          "texto": "Contacto rapido",
+          "tipo": "whatsapp",
+          "mensaje": "Hola, deseo mas informacion sobre la atencion personalizada.",
+          "target": "_blank",
+          "title": "Escribir por WhatsApp"
+        },
+        "imagen": {
+          "url": "https://images.unsplash.com/photo-1580281657527-47f249e8f5dc?auto=format&fit=crop&w=1100&q=80",
+          "alt": "Atencion medica personalizada"
+        }
+      }
+    ]
+  },
+  "bienvenida": {
+    "titulo": "Bienvenido",
+    "parrafos": [
+      "Bienvenido a Terapia Celular Peru, un espacio de medicina regenerativa y terapia celular orientado al tratamiento de enfermedades degenerativas, lesiones cronicas y procesos de recuperacion avanzada.",
+      "Nuestro enfoque combina ciencia, experiencia clinica y acompanamiento humano para ofrecer una atencion integral con tecnologias innovadoras y protocolos personalizados."
+    ],
+    "imagenes": [
+      {
+        "url": "https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=800&q=80",
+        "alt": "Laboratorio medico"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=800&q=80",
+        "alt": "Tratamiento medico"
+      },
+      {
+        "quote": true,
+        "texto": "La medicina no solo debe curar sintomas, sino devolver funcionalidad, confianza y calidad de vida.",
+        "autor": "Dr. Jesus Apaza"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=800&q=80",
+        "alt": "Equipo medico"
+      }
+    ]
+  },
+  "terapia": {
+    "titulo": "Somos Terapia Celular Peru",
+    "imagen": {
+      "url": "https://images.unsplash.com/photo-1579154203451-3c8d15e0b0d8?auto=format&fit=crop&w=1100&q=80",
+      "alt": "Medicina celular"
+    },
+    "items": [
+      {
+        "icono": "bi bi-heart-pulse",
+        "titulo": "Especialistas en medicina regenerativa",
+        "texto": "Diseñamos tratamientos biologicos y naturales con celulas madre, exosomas y terapias personalizadas para distintas patologias."
+      },
+      {
+        "icono": "bi bi-clipboard2-pulse",
+        "titulo": "Tratamientos integrales y personalizados",
+        "texto": "Cada paciente recibe un abordaje unico segun sus necesidades, buscando recuperar funcionalidad y bienestar."
+      },
+      {
+        "icono": "bi bi-award",
+        "titulo": "Reconocimiento internacional",
+        "texto": "Contamos con referentes y alianzas que respaldan la aplicacion de la medicina regenerativa con estandares de calidad."
+      },
+      {
+        "icono": "bi bi-cpu",
+        "titulo": "Tecnologia de punta",
+        "texto": "Integramos equipos y procedimientos modernos para ampliar la seguridad y precision de cada tratamiento."
+      }
+    ]
+  },
+  "noticias": {
+    "titulo": "Noticias y articulos medicos",
+    "texto": "Encuentra informacion de interes medico publicada por nuestro equipo.",
+    "boton": {
+      "texto": "Visita nuestro blog",
+      "href": "https://example.com/blog",
+      "target": "_blank",
+      "title": "Ir al blog"
+    },
+    "items": [
+      {
+        "fecha": { "dia": "12", "mes": "MAR" },
+        "categoria": "Noticias",
+        "titulo": "Celulas madre en la medicina moderna",
+        "texto": "Una mirada clara sobre su aplicacion, potencial y avances en tratamientos regenerativos.",
+        "imagen": {
+          "url": "https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=900&q=80",
+          "alt": "Celulas madre"
+        },
+        "boton": {
+          "texto": "Mas informacion",
+          "href": "https://example.com/blog/celulas-madre",
+          "target": "_blank",
+          "title": "Leer articulo"
+        }
+      },
+      {
+        "fecha": { "dia": "09", "mes": "NOV" },
+        "categoria": "Noticias",
+        "titulo": "Exosomas frescos y reparacion tisular",
+        "texto": "Conoce como estas vesiculas contribuyen a la comunicacion celular y la recuperacion biologica.",
+        "imagen": {
+          "url": "https://images.unsplash.com/photo-1551601651-2a8555f1a136?auto=format&fit=crop&w=900&q=80",
+          "alt": "Exosomas"
+        },
+        "boton": {
+          "texto": "Mas informacion",
+          "href": "https://example.com/blog/exosomas",
+          "target": "_blank",
+          "title": "Leer articulo"
+        }
+      },
+      {
+        "fecha": { "dia": "03", "mes": "AGO" },
+        "categoria": "Noticias",
+        "titulo": "Terapias biologicas para dolor cronico",
+        "texto": "Alternativas modernas para ayudar a pacientes con dolor persistente y limitacion funcional.",
+        "imagen": {
+          "url": "https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=900&q=80",
+          "alt": "Terapia medica"
+        },
+        "boton": {
+          "texto": "Mas informacion",
+          "href": "https://example.com/blog/dolor-cronico",
+          "target": "_blank",
+          "title": "Leer articulo"
+        }
+      },
+      {
+        "fecha": { "dia": "30", "mes": "JUL" },
+        "categoria": "Noticias",
+        "titulo": "Recuperacion integral del paciente",
+        "texto": "El valor de una atencion que combina diagnostico, seguimiento y tecnologias medicas.",
+        "imagen": {
+          "url": "https://images.unsplash.com/photo-1584516150909-c43483ee7932?auto=format&fit=crop&w=900&q=80",
+          "alt": "Recuperacion integral"
+        },
+        "boton": {
+          "texto": "Mas informacion",
+          "href": "https://example.com/blog/recuperacion-integral",
+          "target": "_blank",
+          "title": "Leer articulo"
+        }
+      }
+    ]
+  }
+}

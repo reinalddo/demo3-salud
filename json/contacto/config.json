@@ -1,0 +1,40 @@
+{
+  "pageTitle": "Contacto - Terapia Celular Peru",
+  "hero": {
+    "titulo": "Contacto",
+    "texto": "Escribenos para coordinar tu valoracion o resolver dudas sobre nuestros tratamientos.",
+    "imagen": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1f?auto=format&fit=crop&w=1200&q=80"
+  },
+  "canales": [
+    {
+      "titulo": "Telefono",
+      "texto": "+51 999 111 222",
+      "href": "tel:+51999111222",
+      "icono": "bi bi-telephone"
+    },
+    {
+      "titulo": "Correo",
+      "texto": "contacto@terapiacelularperu.com",
+      "href": "mailto:contacto@terapiacelularperu.com",
+      "icono": "bi bi-envelope"
+    },
+    {
+      "titulo": "WhatsApp",
+      "texto": "Escribenos ahora",
+      "href": {
+        "tipo": "whatsapp",
+        "mensaje": "Hola, deseo mas informacion sobre terapia celular."
+      },
+      "icono": "bi bi-whatsapp"
+    }
+  ],
+  "mapa": {
+    "src": "https://www.google.com/maps?q=Lima+Peru&output=embed",
+    "title": "Mapa de ubicacion",
+    "alto": 320
+  },
+  "formulario": {
+    "titulo": "Mensaje rapido",
+    "boton": "Enviar por WhatsApp"
+  }
+}

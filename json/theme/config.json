@@ -1,0 +1,21 @@
+{
+  "colores": {
+    "primary": "#2f97dc",
+    "accent": "#8fd3ff",
+    "surface": "#ffffff",
+    "soft": "#f1f8fe",
+    "dark": "#0f4c75",
+    "text": "#0b2b40",
+    "navbarText": "#ffffff",
+    "navbarHover": "#dff2ff",
+    "navbarScrolled": "#2f97dc",
+    "footerBg": "#2f97dc",
+    "footerText": "#ffffff",
+    "heroOverlay": "linear-gradient(135deg, rgba(28,129,202,0.96), rgba(78,184,242,0.88))"
+  },
+  "efectos": {
+    "navbarShadow": "0 10px 25px rgba(8, 48, 78, 0.18)",
+    "cardShadow": "0 20px 40px rgba(8, 48, 78, 0.12)",
+    "textShadow": "0 8px 24px rgba(0,0,0,0.18)"
+  }
+}

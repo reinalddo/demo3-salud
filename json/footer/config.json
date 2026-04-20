@@ -1,0 +1,35 @@
+{
+  "marca": {
+    "nombre": "Terapia Celular Peru",
+    "subtitulo": "Medicina regenerativa y terapias biologicas",
+    "href": "./"
+  },
+  "contacto": {
+    "direccion": "Av. Javier Prado 987, Lima, Peru",
+    "telefono": {
+      "texto": "+51 999 111 222",
+      "href": "tel:+51999111222",
+      "target": "_self",
+      "title": "Llamar al consultorio"
+    },
+    "correo": {
+      "texto": "contacto@terapiacelularperu.com",
+      "href": "mailto:contacto@terapiacelularperu.com",
+      "target": "_self",
+      "title": "Enviar correo"
+    }
+  },
+  "enlaces": [
+    { "texto": "Inicio", "href": "./", "title": "Ir al inicio" },
+    { "texto": "Nosotros", "href": "nosotros", "title": "Conocenos" },
+    { "texto": "Servicios", "href": "servicios", "title": "Ver servicios" },
+    { "texto": "Contacto", "href": "contacto", "title": "Contactanos" }
+  ],
+  "social": [
+    { "red": "facebook", "href": "https://facebook.com", "title": "Facebook", "target": "_blank" },
+    { "red": "instagram", "href": "https://instagram.com", "title": "Instagram", "target": "_blank" },
+    { "red": "youtube", "href": "https://youtube.com", "title": "YouTube", "target": "_blank" }
+  ],
+  "horario": ["Lun - Vie: 8:00 - 18:00", "Sab: 9:00 - 13:00"],
+  "copyright": "Terapia Celular Peru 2026"
+}

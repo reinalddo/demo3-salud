@@ -1,0 +1,25 @@
+{
+  "pageTitle": "Nosotros - Terapia Celular Peru",
+  "hero": {
+    "titulo": "Nosotros",
+    "texto": "Conoce nuestro enfoque en medicina regenerativa, experiencia clinica y vision de atencion personalizada.",
+    "imagen": "https://images.unsplash.com/photo-1579684385127-1ef15d0d5b3d?auto=format&fit=crop&w=1200&q=80"
+  },
+  "bloques": [
+    {
+      "titulo": "Nuestra mision",
+      "texto": "Brindar una atencion moderna, segura y humana basada en terapias biologicas y en la mejor evidencia disponible.",
+      "icono": "bi bi-bullseye"
+    },
+    {
+      "titulo": "Nuestra vision",
+      "texto": "Ser un referente regional en tratamientos regenerativos con acompanamiento integral al paciente.",
+      "icono": "bi bi-eye"
+    },
+    {
+      "titulo": "Nuestros valores",
+      "texto": "Ciencia, transparencia, calidez y compromiso con cada proceso de recuperacion.",
+      "icono": "bi bi-shield-check"
+    }
+  ]
+}
