@@ -1,28 +1,47 @@
 {
-  "pageTitle": "Servicios - Terapia Celular Peru",
+  "pageTitle": "Servicios - Terapia Celular Perú",
   "hero": {
-    "titulo": "Servicios medicos",
-    "texto": "Un catalogo inicial de soluciones regenerativas y de apoyo clinico para distintas necesidades de salud.",
-    "imagen": "https://images.unsplash.com/photo-1576765608866-5b510464b2b0?auto=format&fit=crop&w=1200&q=80"
+    "titulo": "Servicios",
+    "subtitulo": "Inicio / Servicios",
+    "detalleIzquierdo": {
+      "url": "https://images.pexels.com/photos/3845126/pexels-photo-3845126.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "alt": "Mascarilla médica"
+    },
+    "detalleDerecho": {
+      "url": "https://images.pexels.com/photos/3825585/pexels-photo-3825585.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "alt": "Estetoscopio médico"
+    }
   },
   "servicios": [
     {
       "titulo": "Medicina regenerativa",
-      "texto": "Protocolos orientados a reparacion tisular y recuperacion funcional.",
+      "boton": "Más información",
       "icono": "bi bi-heart-pulse",
-      "imagen": "https://images.unsplash.com/photo-1580281657527-47f249e8f5dc?auto=format&fit=crop&w=1000&q=80"
+      "imagen": "http://localhost/proyectosgemini/demomedicina2/assets/img/services/service1.jpg"
     },
     {
       "titulo": "Terapia celular",
-      "texto": "Aplicaciones clinicas centradas en apoyo biologico y control de procesos inflamatorios.",
+      "boton": "Más información",
       "icono": "bi bi-cpu",
-      "imagen": "https://images.unsplash.com/photo-1532938911079-1b06ac7ceec7?auto=format&fit=crop&w=1000&q=80"
+      "imagen": "http://localhost/proyectosgemini/demomedicina2/assets/img/services/service3.jpg"
     },
     {
-      "titulo": "Valoracion integral",
-      "texto": "Revision personalizada para definir el mejor plan medico para cada paciente.",
+      "titulo": "Laserterapia",
+      "boton": "Más información",
       "icono": "bi bi-clipboard2-pulse",
-      "imagen": "https://images.unsplash.com/photo-1584433144859-1fc3ab64a957?auto=format&fit=crop&w=1000&q=80"
+      "imagen": "http://localhost/proyectosgemini/demomedicina2/assets/img/services/service2.jpg"
+    },
+    {
+      "titulo": "Sueroterapia",
+      "boton": "Más información",
+      "icono": "bi bi-droplet-half",
+      "imagen": "http://localhost/proyectosgemini/demomedicina2/assets/img/doctor/doctor1.jpg"
+    },
+    {
+      "titulo": "Células madre",
+      "boton": "Más información",
+      "icono": "bi bi-activity",
+      "imagen": "http://localhost/proyectosgemini/demomedicina2/assets/img/hero/hero1.jpg"
     }
   ]
 }

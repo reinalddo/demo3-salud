@@ -123,6 +123,38 @@ img{max-width:100%;display:block}
 .about-advantage-item strong{font-size:.82rem;color:#60788a;text-transform:uppercase;letter-spacing:.04em}
 .about-advantage-item span{font-size:.74rem;color:#8ea0b0}
 
+.services-hero{position:relative;min-height:220px;background:linear-gradient(135deg, rgba(52,153,219,.97), rgba(48,145,208,.96));overflow:hidden}
+.services-hero::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 16% 24%, rgba(255,255,255,.14), transparent 14%),radial-gradient(circle at 86% 22%, rgba(255,255,255,.16), transparent 18%)}
+.services-hero-overlay{position:absolute;inset:0;background:linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,.08))}
+.services-hero-content{padding-top:2.5rem;padding-bottom:2.5rem}
+.services-hero-title{font-size:clamp(2.2rem,5vw,3.1rem);font-weight:800;letter-spacing:-.03em;text-shadow:var(--text-shadow-soft)}
+.services-hero-breadcrumb{font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;opacity:.88}
+.services-hero-decoration{position:absolute;bottom:0;top:auto;width:130px;height:130px;object-fit:cover;filter:drop-shadow(0 16px 28px rgba(0,0,0,.18))}
+.services-hero-left{left:0;border-bottom-right-radius:1.4rem;clip-path:polygon(0 0, 84% 0, 100% 22%, 100% 100%, 0 100%)}
+.services-hero-right{right:0;border-bottom-left-radius:1.4rem;clip-path:polygon(0 22%, 16% 0, 100% 0, 100% 100%, 0 100%)}
+
+.services-grid{padding-top:.25rem}
+.service-card-overlay{border:0;border-radius:1rem;overflow:hidden;box-shadow:var(--card-shadow);background:#fff;min-height:13rem}
+.service-card-media{position:relative;min-height:13rem;height:100%;overflow:hidden}
+.service-card-media img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .45s ease,filter .3s ease;filter:brightness(.88)}
+.service-card-backdrop{position:absolute;inset:0;background:linear-gradient(180deg, rgba(255,255,255,.02), rgba(0,0,0,.45))}
+.service-card-copy{position:absolute;left:1rem;right:1rem;bottom:1rem;z-index:1;color:#fff}
+.service-card-copy h3{font-size:1rem;line-height:1.2;font-weight:800;text-transform:uppercase;letter-spacing:.01em;margin:0 0 .75rem;text-shadow:0 8px 18px rgba(0,0,0,.35)}
+.service-card-link{font-weight:700;font-size:.72rem;padding:.32rem .7rem;border-color:rgba(255,255,255,.52);text-transform:uppercase;letter-spacing:.04em}
+.service-card-overlay:hover img{transform:scale(1.05);filter:brightness(.95)}
+
+@media (min-width: 768px){
+    .services-hero{min-height:260px}
+    .services-hero-decoration{width:160px;height:160px}
+    .service-card-overlay{min-height:14rem}
+    .service-card-media{min-height:14rem}
+}
+
+@media (max-width: 767.98px){
+    .services-hero-decoration{width:92px;height:92px;opacity:.9}
+    .services-hero-content{padding-top:2rem;padding-bottom:2rem}
+}
+
 @media (min-width: 768px){
     .about-hero{min-height:260px}
     .about-hero-decoration{width:160px;height:160px}
