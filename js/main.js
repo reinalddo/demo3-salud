@@ -75,7 +75,34 @@ document.addEventListener('DOMContentLoaded', function () {
 
     if (scrollTopButton) {
         scrollTopButton.addEventListener('click', function () {
-            window.scrollTo({ top: 0, behavior: 'smooth' });
+            var start = window.pageYOffset || document.documentElement.scrollTop || 0;
+            var duration = 650;
+            var startTime = null;
+
+            function easeInOutQuad(time, from, change, total) {
+                time /= total / 2;
+                if (time < 1) {
+                    return change / 2 * time * time + from;
+                }
+                time--;
+                return -change / 2 * (time * (time - 2) - 1) + from;
+            }
+
+            function animate(timestamp) {
+                if (startTime === null) {
+                    startTime = timestamp;
+                }
+
+                var elapsed = timestamp - startTime;
+                var current = easeInOutQuad(elapsed, start, -start, duration);
+                window.scrollTo(0, current);
+
+                if (elapsed < duration) {
+                    requestAnimationFrame(animate);
+                }
+            }
+
+            requestAnimationFrame(animate);
         });
     }
 

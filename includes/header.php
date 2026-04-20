@@ -20,7 +20,8 @@ $headerLogoTitle = $headerLogo['title'] ?? 'Ir al inicio';
 $headerLogoIcon = $headerLogo['icono'] ?? 'bi bi-heart-pulse-fill';
 $headerCtaText = $headerCta['texto'] ?? 'Cita';
 $headerCtaHref = $headerCta['href'] ?? wa_link('Hola, quiero agendar una cita.');
-$headerCtaTarget = $headerCta['target'] ?? '_blank';
+$headerCtaResolvedHref = resolve_link_href($headerCta['href'] ?? $headerCtaHref);
+$headerCtaResolvedTarget = resolve_link_target($headerCta['href'] ?? [], $headerCta['target'] ?? '_blank');
 $headerCtaTitle = $headerCta['title'] ?? 'Agendar cita por WhatsApp';
 
 $themePrimary = htmlspecialchars($themeColors['primary'] ?? '#2f97dc', ENT_QUOTES, 'UTF-8');
@@ -90,7 +91,7 @@ $themeTextShadow = htmlspecialchars($themeEffects['textShadow'] ?? '0 8px 24px r
                 <small><?php echo htmlspecialchars($headerLogoSubtitle, ENT_QUOTES, 'UTF-8'); ?></small>
             </span>
         </a>
-        <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Alternar navegacion">
+        <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Alternar navegación">
             <span class="navbar-toggler-icon"></span>
         </button>
         <div class="collapse navbar-collapse" id="mainNav">
@@ -105,7 +106,7 @@ $themeTextShadow = htmlspecialchars($themeEffects['textShadow'] ?? '0 8px 24px r
                 <?php foreach ($headerSocial as $social): ?>
                     <a class="social-link" href="<?php echo htmlspecialchars(project_url($social['href'] ?? '#'), ENT_QUOTES, 'UTF-8'); ?>" target="<?php echo htmlspecialchars($social['target'] ?? '_self', ENT_QUOTES, 'UTF-8'); ?>" title="<?php echo htmlspecialchars($social['title'] ?? '', ENT_QUOTES, 'UTF-8'); ?>" aria-label="<?php echo htmlspecialchars($social['red'] ?? '', ENT_QUOTES, 'UTF-8'); ?>"><i class="bi bi-<?php echo htmlspecialchars($social['red'] ?? '', ENT_QUOTES, 'UTF-8'); ?>"></i></a>
                 <?php endforeach; ?>
-                <a class="btn btn-light btn-cta rounded-pill px-4 fw-bold" href="<?php echo htmlspecialchars(project_url($headerCtaHref), ENT_QUOTES, 'UTF-8'); ?>" target="<?php echo htmlspecialchars($headerCtaTarget, ENT_QUOTES, 'UTF-8'); ?>" title="<?php echo htmlspecialchars($headerCtaTitle, ENT_QUOTES, 'UTF-8'); ?>"><i class="bi bi-whatsapp me-1"></i><?php echo htmlspecialchars($headerCtaText, ENT_QUOTES, 'UTF-8'); ?></a>
+                <a class="btn btn-light btn-cta rounded-pill px-4 fw-bold" href="<?php echo htmlspecialchars($headerCtaResolvedHref, ENT_QUOTES, 'UTF-8'); ?>" target="<?php echo htmlspecialchars($headerCtaResolvedTarget, ENT_QUOTES, 'UTF-8'); ?>" title="<?php echo htmlspecialchars($headerCtaTitle, ENT_QUOTES, 'UTF-8'); ?>"><i class="bi bi-whatsapp me-1"></i><?php echo htmlspecialchars($headerCtaText, ENT_QUOTES, 'UTF-8'); ?></a>
             </div>
         </div>
     </div>

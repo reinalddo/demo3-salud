@@ -13,7 +13,7 @@ include 'includes/header.php';
 
 <main class="overflow-hidden">
     <section class="hero-shell">
-        <div id="homeHero" class="carousel slide hero-carousel" data-bs-ride="carousel" data-bs-interval="6500" data-bs-touch="true">
+        <div id="homeHero" class="carousel slide carousel-fade hero-carousel" data-bs-ride="carousel" data-bs-interval="6500" data-bs-touch="true">
             <div class="carousel-inner">
                 <?php foreach ($heroSlides as $index => $slide): ?>
                     <div class="carousel-item<?php echo $index === 0 ? ' active' : ''; ?>">
@@ -74,7 +74,12 @@ include 'includes/header.php';
                     <?php foreach (($bienvenida['imagenes'] ?? []) as $item): ?>
                         <div class="mosaic-card<?php echo !empty($item['quote']) ? ' mosaic-quote' : ''; ?>">
                             <?php if (!empty($item['quote'])): ?>
-                                <div>
+                                <div class="quote-card-inner">
+                                    <?php if (!empty($item['imagen']['url'])): ?>
+                                        <div class="quote-avatar">
+                                            <img src="<?php echo htmlspecialchars(asset_url($item['imagen']['url']), ENT_QUOTES, 'UTF-8'); ?>" alt="<?php echo htmlspecialchars($item['imagen']['alt'] ?? $item['autor'] ?? '', ENT_QUOTES, 'UTF-8'); ?>">
+                                        </div>
+                                    <?php endif; ?>
                                     <p>"<?php echo htmlspecialchars($item['texto'] ?? '', ENT_QUOTES, 'UTF-8'); ?>"</p>
                                     <small><?php echo htmlspecialchars($item['autor'] ?? '', ENT_QUOTES, 'UTF-8'); ?></small>
                                 </div>
@@ -95,9 +100,14 @@ include 'includes/header.php';
                     <div class="story-visual">
                         <div class="story-ring"></div>
                         <div class="story-ring small"></div>
-                        <div class="story-image">
+                        <div class="story-image-main" style="background-image: url('<?php echo htmlspecialchars(asset_url($terapia['imagen']['url'] ?? ''), ENT_QUOTES, 'UTF-8'); ?>');">
                             <img src="<?php echo htmlspecialchars(asset_url($terapia['imagen']['url'] ?? ''), ENT_QUOTES, 'UTF-8'); ?>" alt="<?php echo htmlspecialchars($terapia['imagen']['alt'] ?? '', ENT_QUOTES, 'UTF-8'); ?>">
                         </div>
+                        <?php if (!empty($terapia['imagenSecundaria']['url'])): ?>
+                            <div class="story-image-storyboard">
+                                <img src="<?php echo htmlspecialchars(asset_url($terapia['imagenSecundaria']['url']), ENT_QUOTES, 'UTF-8'); ?>" alt="<?php echo htmlspecialchars($terapia['imagenSecundaria']['alt'] ?? '', ENT_QUOTES, 'UTF-8'); ?>">
+                            </div>
+                        <?php endif; ?>
                     </div>
                 </div>
                 <div class="col-lg-7" data-aos="fade-left">
@@ -141,7 +151,7 @@ include 'includes/header.php';
                             <div class="news-tag"><?php echo htmlspecialchars($item['categoria'] ?? 'Noticias', ENT_QUOTES, 'UTF-8'); ?></div>
                             <h4><?php echo htmlspecialchars($item['titulo'] ?? '', ENT_QUOTES, 'UTF-8'); ?></h4>
                             <p><?php echo htmlspecialchars($item['texto'] ?? '', ENT_QUOTES, 'UTF-8'); ?></p>
-                            <a class="more" href="<?php echo htmlspecialchars(resolve_link_href($item['boton'] ?? []), ENT_QUOTES, 'UTF-8'); ?>" target="<?php echo htmlspecialchars(resolve_link_target($item['boton'] ?? []), ENT_QUOTES, 'UTF-8'); ?>" title="<?php echo htmlspecialchars($item['boton']['title'] ?? '', ENT_QUOTES, 'UTF-8'); ?>"><?php echo htmlspecialchars($item['boton']['texto'] ?? 'Mas informacion', ENT_QUOTES, 'UTF-8'); ?></a>
+                            <a class="more" href="<?php echo htmlspecialchars(resolve_link_href($item['boton'] ?? []), ENT_QUOTES, 'UTF-8'); ?>" target="<?php echo htmlspecialchars(resolve_link_target($item['boton'] ?? []), ENT_QUOTES, 'UTF-8'); ?>" title="<?php echo htmlspecialchars($item['boton']['title'] ?? '', ENT_QUOTES, 'UTF-8'); ?>"><?php echo htmlspecialchars($item['boton']['texto'] ?? 'Más información', ENT_QUOTES, 'UTF-8'); ?></a>
                         </div>
                     </article>
                 <?php endforeach; ?>

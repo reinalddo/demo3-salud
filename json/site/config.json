@@ -1,5 +1,5 @@
 {
-  "nombre": "Terapia Celular Peru",
+  "nombre": "Terapia Celular Perú",
   "eslogan": "Medicina regenerativa con enfoque humano y resultados visibles.",
   "favicon": "https://cdn-icons-png.flaticon.com/512/2966/2966327.png",
   "telefonoWhatsapp": "51999111222",
@@ -13,6 +13,6 @@
     "href": "mailto:contacto@terapiacelularperu.com",
     "title": "Enviar correo"
   },
-  "direccion": "Av. Javier Prado 987, Lima, Peru",
-  "horario": ["Lun - Vie: 8:00 - 18:00", "Sab: 9:00 - 13:00"]
+  "direccion": "Av. Javier Prado 987, Lima, Perú",
+  "horario": ["Lun - Vie: 8:00 - 18:00", "Sáb: 9:00 - 13:00"]
 }

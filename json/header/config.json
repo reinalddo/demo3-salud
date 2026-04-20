@@ -1,6 +1,6 @@
 {
   "logo": {
-    "texto": "Terapia Celular Peru",
+    "texto": "Terapia Celular Perú",
     "subtexto": "Medicina regenerativa",
     "href": "./",
     "target": "_self",
@@ -12,9 +12,9 @@
   },
   "menu": [
     { "texto": "Inicio", "href": "./", "title": "Ir al inicio" },
-    { "texto": "Nosotros", "href": "nosotros", "title": "Conocenos" },
+    { "texto": "Nosotros", "href": "nosotros", "title": "Conócenos" },
     { "texto": "Servicios", "href": "servicios", "title": "Ver servicios" },
-    { "texto": "Contacto", "href": "contacto", "title": "Contactanos" }
+    { "texto": "Contacto", "href": "contacto", "title": "Contáctanos" }
   ],
   "social": [
     { "red": "facebook", "href": "https://facebook.com", "title": "Facebook", "target": "_blank" },
