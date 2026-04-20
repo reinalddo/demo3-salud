@@ -81,6 +81,62 @@ img{max-width:100%;display:block}
 .story-card h4{font-size:1rem;font-weight:800;color:#1f5477;margin:.85rem 0 .4rem}
 .story-card p{font-size:.92rem;line-height:1.7;color:#60788a;margin:0}
 
+.about-hero{position:relative;min-height:220px;background:linear-gradient(135deg, rgba(52,153,219,.97), rgba(48,145,208,.96));overflow:hidden}
+.about-hero::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 16% 24%, rgba(255,255,255,.14), transparent 14%),radial-gradient(circle at 86% 22%, rgba(255,255,255,.16), transparent 18%)}
+.about-hero-overlay{position:absolute;inset:0;background:linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,.08))}
+.about-hero-content{padding-top:2.5rem;padding-bottom:2.5rem}
+.about-hero-title{font-size:clamp(2.2rem,5vw,3.1rem);font-weight:800;letter-spacing:-.03em;text-shadow:var(--text-shadow-soft)}
+.about-hero-breadcrumb{font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;opacity:.88}
+.about-hero-decoration{position:absolute;bottom:0;top:auto;width:130px;height:130px;object-fit:cover;filter:drop-shadow(0 16px 28px rgba(0,0,0,.18))}
+.about-hero-left{left:0;border-bottom-right-radius:1.4rem;clip-path:polygon(0 0, 84% 0, 100% 22%, 100% 100%, 0 100%)}
+.about-hero-right{right:0;border-bottom-left-radius:1.4rem;clip-path:polygon(0 22%, 16% 0, 100% 0, 100% 100%, 0 100%)}
+
+.about-intro-image{width:100%;max-height:460px;object-fit:cover}
+.about-section-title{color:var(--primary);font-weight:800;letter-spacing:-.03em}
+.about-intro-text{color:#5e7384;line-height:1.9}
+.about-checklist{display:grid;gap:.75rem}
+.about-checklist li{display:flex;gap:.7rem;align-items:flex-start;color:#4f6477}
+.about-checklist i{color:var(--primary);margin-top:.2rem}
+.about-checklist span{line-height:1.7}
+
+.about-stats{background:linear-gradient(180deg, #eff8ff 0%, #ffffff 100%)}
+.about-stats-panel{position:relative;overflow:hidden;border-radius:1.5rem;background:linear-gradient(135deg, rgba(48,145,208,.95), rgba(68,165,227,.95));color:#fff;padding:2rem;box-shadow:0 24px 50px rgba(33,136,211,.18)}
+.about-stats-panel::before{content:"";position:absolute;inset:0;background:url('https://images.unsplash.com/photo-1585435557343-3b092031d4f1?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;opacity:.12}
+.about-stats-panel > .row{position:relative;z-index:1}
+.about-stats-value{font-size:clamp(3.5rem,10vw,5.6rem);line-height:.9;font-weight:300;letter-spacing:-.05em}
+.about-stats-caption{opacity:.88}
+.about-stats-title{font-size:clamp(1.6rem,4vw,2.4rem);font-weight:800;line-height:1.15;margin-bottom:.75rem}
+.about-stats-text{max-width:40rem;line-height:1.8;opacity:.95}
+
+.about-staff-text{color:#5e7384;line-height:1.9;max-width:52rem}
+.staff-card{border-radius:1rem;overflow:hidden;background:#fff;box-shadow:var(--card-shadow);border:1px solid rgba(47,151,220,.08);display:flex;flex-direction:column}
+.staff-card-image{position:relative;aspect-ratio:1 / 1.1;overflow:hidden}
+.staff-card-image img{width:100%;height:100%;object-fit:cover}
+.staff-card-body{padding:1rem;text-align:center}
+.staff-card-body h4{font-size:.95rem;font-weight:800;color:#183e5b;margin-bottom:.25rem}
+.staff-card-body p{font-size:.78rem;color:#7b8c9a;margin-bottom:.85rem;line-height:1.5}
+
+.about-advantages{background:#fff}
+.about-advantages-bar{background:#fff;border-top:1px solid rgba(47,151,220,.08);border-bottom:1px solid rgba(47,151,220,.08);padding:1rem .25rem;box-shadow:0 10px 30px rgba(8,48,78,.05)}
+.about-advantage-item{display:flex;flex-direction:column;align-items:center;gap:.35rem;padding:.4rem .2rem}
+.about-advantage-item i{font-size:.95rem;color:#79a789}
+.about-advantage-item strong{font-size:.82rem;color:#60788a;text-transform:uppercase;letter-spacing:.04em}
+.about-advantage-item span{font-size:.74rem;color:#8ea0b0}
+
+@media (min-width: 768px){
+    .about-hero{min-height:260px}
+    .about-hero-decoration{width:160px;height:160px}
+    .about-stats-panel{padding:2.5rem}
+}
+
+@media (max-width: 767.98px){
+    .about-hero-decoration{width:92px;height:92px;opacity:.9}
+    .about-hero-content{padding-top:2rem;padding-bottom:2rem}
+    .about-stats-panel{padding:1.5rem}
+    .about-stats-value{text-align:center}
+    .about-hero-left,.about-hero-right{bottom:0}
+}
+
 .news-grid{display:grid;gap:1rem}
 .news-card{position:relative;border:0;border-radius:1rem;overflow:hidden;box-shadow:var(--card-shadow);background:#fff;transition:transform .2s ease,box-shadow .2s ease}
 .news-card:hover{transform:translateY(-6px);box-shadow:0 26px 45px rgba(8,48,78,.16)}

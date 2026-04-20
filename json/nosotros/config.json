@@ -1,25 +1,87 @@
 {
-  "pageTitle": "Nosotros - Terapia Celular Peru",
+  "pageTitle": "Nosotros - Terapia Celular Perú",
   "hero": {
     "titulo": "Nosotros",
-    "texto": "Conoce nuestro enfoque en medicina regenerativa, experiencia clinica y vision de atencion personalizada.",
-    "imagen": "https://images.unsplash.com/photo-1579684385127-1ef15d0d5b3d?auto=format&fit=crop&w=1200&q=80"
+    "subtitulo": "Inicio / Nosotros",
+    "fondo": "https://images.pexels.com/photos/8460096/pexels-photo-8460096.jpeg?cs=srgb&dl=pexels-ivan-samkov-7676729-8460096.jpg&fm=jpg",
+    "detalleIzquierdo": {
+      "url": "https://images.pexels.com/photos/263402/pexels-photo-263402.jpeg?cs=srgb&dl=pexels-photo-263402.jpg&fm=jpg",
+      "alt": "Mascarilla médica"
+    },
+    "detalleDerecho": {
+      "url": "https://images.pexels.com/photos/40568/medical-appointment-doctor-healthcare-40568.jpeg?cs=srgb&dl=pexels-pixabay-40568.jpg&fm=jpg",
+      "alt": "Estetoscopio médico"
+    }
   },
-  "bloques": [
+  "introduccion": {
+    "titulo": "¿Quiénes somos y por qué elegirnos?",
+    "imagen": "https://images.pexels.com/photos/4021775/pexels-photo-4021775.jpeg?cs=srgb&dl=pexels-karolina-grabowska-4021775.jpg&fm=jpg",
+    "texto": [
+      "Somos una empresa con experiencia, calidad y compromiso.",
+      "Somos una empresa referente en tratamientos regenerativos en Perú, con más de 13 años de trayectoria y miles de pacientes atendidos con éxito.",
+      "Contamos con un equipo de médicos especialistas y profesionales capacitados en las últimas técnicas de medicina regenerativa, terapia celular y acompañamiento clínico."
+    ],
+    "lista": [
+      "Calidad: ofrecemos tratamientos regenerativos de última generación, con tecnología de punta y protocolos rigurosos.",
+      "Compromiso: brindamos atención integral y seguimiento cercano para cada paciente.",
+      "Innovación: aplicamos terapias regenerativas con un enfoque moderno, seguro y eficiente."
+    ]
+  },
+  "estadistica": {
+    "valor": "80%",
+    "titulo": "Nuestros pacientes nos respaldan",
+    "texto": "Más del 80 % de ellos está satisfecho con los resultados de nuestros tratamientos regenerativos, el apoyo recibido y la mejora en su calidad de vida."
+  },
+  "staff": {
+    "titulo": "STAFF MÉDICO",
+    "texto": "Nuestro staff médico está conformado por profesionales altamente especializados en medicina regenerativa, con formación continua y experiencia clínica en terapias biológicas y celulares.",
+    "items": [
+      {
+        "nombre": "Dr. Jesús Apaza Meza",
+        "cargo": "Médico Cirujano | CNP 36400",
+        "imagen": "https://images.pexels.com/photos/6111620/pexels-photo-6111620.jpeg?cs=srgb&dl=pexels-cedric-fauntleroy-6111620.jpg&fm=jpg",
+        "boton": "Más información"
+      },
+      {
+        "nombre": "Dr. Juan Carlos Sifuentes",
+        "cargo": "Médico Cirujano | CMP 9593",
+        "imagen": "https://images.pexels.com/photos/5327585/pexels-photo-5327585.jpeg?cs=srgb&dl=pexels-tima-miroshnichenko-5327585.jpg&fm=jpg",
+        "boton": "Más información"
+      },
+      {
+        "nombre": "Dra. Yolanda Fuquea Reyes",
+        "cargo": "Médico Cirujano | CNP 97386",
+        "imagen": "https://images.pexels.com/photos/5327588/pexels-photo-5327588.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "boton": "Más información"
+      },
+      {
+        "nombre": "Dra. Mariela Elguin Cárdenas",
+        "cargo": "Médico Cirujano | CMP",
+        "imagen": "https://images.pexels.com/photos/6749834/pexels-photo-6749834.jpeg?cs=srgb&dl=pexels-shkrabaanthony-6749834.jpg&fm=jpg",
+        "boton": "Más información"
+      }
+    ]
+  },
+  "ventajas": [
     {
-      "titulo": "Nuestra mision",
-      "texto": "Brindar una atencion moderna, segura y humana basada en terapias biologicas y en la mejor evidencia disponible.",
-      "icono": "bi bi-bullseye"
+      "icono": "bi bi-calendar2-check",
+      "titulo": "Citas en línea",
+      "texto": "Realiza tu cita en línea"
     },
     {
-      "titulo": "Nuestra vision",
-      "texto": "Ser un referente regional en tratamientos regenerativos con acompanamiento integral al paciente.",
-      "icono": "bi bi-eye"
+      "icono": "bi bi-clock-history",
+      "titulo": "Atención virtual 24/7",
+      "texto": "Te atendemos siempre"
     },
     {
-      "titulo": "Nuestros valores",
-      "texto": "Ciencia, transparencia, calidez y compromiso con cada proceso de recuperacion.",
-      "icono": "bi bi-shield-check"
+      "icono": "bi bi-shield-check",
+      "titulo": "Pagos seguros",
+      "texto": "Cualquier método de pago"
+    },
+    {
+      "icono": "bi bi-emoji-smile",
+      "titulo": "100 % satisfacción",
+      "texto": "Recibe la mejor atención"
     }
   ]
 }
