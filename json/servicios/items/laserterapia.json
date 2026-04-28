@@ -1,0 +1,73 @@
+{
+  "slug": "laserterapia",
+  "orden": 3,
+  "listado": {
+    "titulo": "Laserterapia",
+    "resumen": "Apoyo terapéutico para procesos de alivio y recuperación.",
+    "imagen": "https://images.unsplash.com/photo-1584516150909-c43483ee7932?auto=format&fit=crop&w=900&q=80",
+    "alt": "Laserterapia",
+    "boton": "Ver detalle"
+  },
+  "detalle": {
+    "pageTitle": "Laserterapia - Terapia Celular Perú",
+    "hero": {
+      "titulo": "Laserterapia",
+      "subtitulo": "Inicio / Servicios / Laserterapia",
+      "detalleIzquierdo": {
+        "url": "https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Equipo médico"
+      },
+      "detalleDerecho": {
+        "url": "https://images.unsplash.com/photo-1551190822-a9333d879b1f?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Consulta médica"
+      }
+    },
+    "intro": {
+      "titulo": "¿Cómo funciona la laserterapia?",
+      "imagen": "https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=1200&q=80",
+      "texto": [
+        "La laserterapia se emplea como apoyo clínico en procesos que buscan disminuir molestias y favorecer la recuperación funcional.",
+        "Nuestro enfoque siempre es médico y personalizado, con indicaciones claras y supervisión profesional."
+      ],
+      "lista": [
+        "Tratamientos no invasivos.",
+        "Aplicación supervisada por especialistas.",
+        "Protocolo adaptado al caso clínico."
+      ]
+    },
+    "bloques": [
+      {
+        "titulo": "Aplicación clínica",
+        "imagen": "https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=1200&q=80",
+        "texto": [
+          "Se utiliza dentro de un plan integral para acompañar distintas necesidades de recuperación y cuidado del paciente."
+        ],
+        "lista": [
+          "Control de síntomas.",
+          "Acompañamiento funcional.",
+          "Sesiones planificadas."
+        ]
+      },
+      {
+        "titulo": "Seguimiento recomendado",
+        "texto": [
+          "La cantidad de sesiones y la frecuencia dependen de la evaluación médica y de la evolución observada durante el tratamiento."
+        ],
+        "lista": [
+          "Evaluación inicial.",
+          "Plan de sesiones.",
+          "Revisión de resultados."
+        ]
+      }
+    ],
+    "cta": {
+      "titulo": "Agenda tu valoración",
+      "texto": "Conversemos sobre tu caso y te orientamos con claridad.",
+      "boton": "Solicitar cita",
+      "link": {
+        "tipo": "whatsapp",
+        "mensaje": "Hola, quiero información sobre laserterapia"
+      }
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "slug": "celulas-madre",
+  "orden": 5,
+  "listado": {
+    "titulo": "Células madre",
+    "resumen": "Alternativa avanzada dentro de la medicina regenerativa.",
+    "imagen": "https://images.pexels.com/photos/5327587/pexels-photo-5327587.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "alt": "Células madre",
+    "boton": "Ver detalle"
+  },
+  "detalle": {
+    "pageTitle": "Células madre - Terapia Celular Perú",
+    "hero": {
+      "titulo": "Células madre",
+      "subtitulo": "Inicio / Servicios / Células madre",
+      "detalleIzquierdo": {
+        "url": "https://images.pexels.com/photos/5327585/pexels-photo-5327585.jpeg?cs=srgb&dl=pexels-tima-miroshnichenko-5327585.jpg&fm=jpg",
+        "alt": "Equipo médico"
+      },
+      "detalleDerecho": {
+        "url": "https://images.unsplash.com/photo-1551601651-2a8555f1a136?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Tratamiento médico"
+      }
+    },
+    "intro": {
+      "titulo": "¿Por qué son importantes?",
+      "imagen": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1200&q=80",
+      "texto": [
+        "Las células madre representan una de las herramientas más avanzadas dentro de la medicina regenerativa por su potencial de apoyo en distintos procesos clínicos.",
+        "En nuestra práctica priorizamos la evaluación médica y el uso responsable de cada protocolo."
+      ],
+      "lista": [
+        "Evaluación especializada.",
+        "Aplicación según indicación médica.",
+        "Acompañamiento antes y después del tratamiento."
+      ]
+    },
+    "bloques": [
+      {
+        "titulo": "Enfoque regenerativo",
+        "imagen": "https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=1200&q=80",
+        "texto": [
+          "El objetivo es integrar el tratamiento dentro de un plan médico personalizado para cada paciente."
+        ],
+        "lista": [
+          "Planificación individual.",
+          "Control clínico.",
+          "Seguimiento por especialistas."
+        ]
+      },
+      {
+        "titulo": "Indicaciones y seguimiento",
+        "texto": [
+          "El equipo médico determina si existe indicación, cuál es el protocolo adecuado y qué seguimiento se necesita para cada caso."
+        ],
+        "lista": [
+          "Evaluación inicial.",
+          "Definición del protocolo.",
+          "Monitoreo de la evolución."
+        ]
+      }
+    ],
+    "cta": {
+      "titulo": "Consulta tu caso",
+      "texto": "Recibe orientación profesional sobre esta alternativa terapéutica.",
+      "boton": "Solicitar cita",
+      "link": {
+        "tipo": "whatsapp",
+        "mensaje": "Hola, quiero información sobre células madre"
+      }
+    }
+  }
+}

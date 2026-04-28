@@ -1,0 +1,73 @@
+{
+  "slug": "sueroterapia",
+  "orden": 4,
+  "listado": {
+    "titulo": "Sueroterapia",
+    "resumen": "Soporte clínico para hidratación y recuperación integral.",
+    "imagen": "https://images.pexels.com/photos/19438558/pexels-photo-19438558.jpeg?cs=srgb&dl=pexels-oys-photography-838143052-19438558.jpg&fm=jpg",
+    "alt": "Sueroterapia",
+    "boton": "Ver detalle"
+  },
+  "detalle": {
+    "pageTitle": "Sueroterapia - Terapia Celular Perú",
+    "hero": {
+      "titulo": "Sueroterapia",
+      "subtitulo": "Inicio / Servicios / Sueroterapia",
+      "detalleIzquierdo": {
+        "url": "https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Terapia intravenosa"
+      },
+      "detalleDerecho": {
+        "url": "https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Apoyo clínico"
+      }
+    },
+    "intro": {
+      "titulo": "Sueroterapia con enfoque médico",
+      "imagen": "https://images.unsplash.com/photo-1585435557343-3b092031d4f1?auto=format&fit=crop&w=1200&q=80",
+      "texto": [
+        "La sueroterapia forma parte de protocolos de soporte que se diseñan de acuerdo con las necesidades específicas de cada paciente.",
+        "Nuestro equipo define la composición y la frecuencia de aplicación después de una evaluación médica completa."
+      ],
+      "lista": [
+        "Atención individualizada.",
+        "Protocolos seguros y supervisados.",
+        "Seguimiento clínico permanente."
+      ]
+    },
+    "bloques": [
+      {
+        "titulo": "¿Qué aporta?",
+        "imagen": "https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1200&q=80",
+        "texto": [
+          "Se emplea como soporte para acompañar procesos de recuperación, hidratación y bienestar general bajo criterio médico."
+        ],
+        "lista": [
+          "Rehidratación controlada.",
+          "Soporte nutricional específico.",
+          "Aplicación profesional."
+        ]
+      },
+      {
+        "titulo": "Planificación del tratamiento",
+        "texto": [
+          "La indicación exacta depende de la evaluación clínica y de los objetivos planteados para cada paciente."
+        ],
+        "lista": [
+          "Diagnóstico inicial.",
+          "Definición de protocolo.",
+          "Control y seguimiento."
+        ]
+      }
+    ],
+    "cta": {
+      "titulo": "Solicita más información",
+      "texto": "Te orientamos sobre la mejor alternativa de acuerdo con tu caso.",
+      "boton": "Solicitar cita",
+      "link": {
+        "tipo": "whatsapp",
+        "mensaje": "Hola, quiero información sobre sueroterapia"
+      }
+    }
+  }
+}

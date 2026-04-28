@@ -3,7 +3,11 @@ include 'includes/funciones.php';
 
 $serviciosConfig = load_json_data('servicios/config.json', []);
 $hero = $serviciosConfig['hero'] ?? [];
-$servicios = $serviciosConfig['servicios'] ?? [];
+$servicios = load_json_collection('servicios/items');
+
+if (empty($servicios)) {
+    $servicios = $serviciosConfig['servicios'] ?? [];
+}
 
 $pageTitle = $serviciosConfig['pageTitle'] ?? ('Servicios - ' . $clinic_name);
 include 'includes/header.php';
@@ -30,15 +34,29 @@ include 'includes/header.php';
         <div class="container">
             <div class="row g-4 services-grid">
                 <?php foreach ($servicios as $index => $servicio): ?>
-                    <div class="col-12 col-md-6" data-aos="zoom-in" data-aos-delay="<?php echo (int) (($index + 1) * 80); ?>">
+                    <?php
+                    $listado = $servicio['listado'] ?? $servicio;
+                    $detalle = $servicio['detalle'] ?? [];
+                    $slug = trim((string) ($servicio['slug'] ?? ''));
+                    if ($slug === '') {
+                        $sourceName = pathinfo((string) ($servicio['_source'] ?? ''), PATHINFO_FILENAME);
+                        $slug = strtolower(trim((string) preg_replace('/[^a-z0-9]+/i', '-', $sourceName), '-'));
+                    }
+                    $serviceUrl = $slug !== '' ? project_url('servicio.php?slug=' . rawurlencode($slug)) : project_url('servicios.php');
+                    ?>
+                    <div class="col-12 col-sm-6 col-xl-4" data-aos="zoom-in" data-aos-delay="<?php echo (int) (($index + 1) * 80); ?>">
                         <article class="service-card service-card-overlay h-100">
                             <div class="service-card-media">
-                                <img src="<?php echo htmlspecialchars(asset_url($servicio['imagen'] ?? ''), ENT_QUOTES, 'UTF-8'); ?>" alt="<?php echo htmlspecialchars($servicio['titulo'] ?? '', ENT_QUOTES, 'UTF-8'); ?>">
+                                <img src="<?php echo htmlspecialchars(asset_url($listado['imagen'] ?? ($servicio['imagen'] ?? '')), ENT_QUOTES, 'UTF-8'); ?>" alt="<?php echo htmlspecialchars($listado['alt'] ?? ($listado['titulo'] ?? ($servicio['titulo'] ?? '')), ENT_QUOTES, 'UTF-8'); ?>">
                                 <div class="service-card-backdrop"></div>
                                 <div class="service-card-copy">
-                                    <h3><?php echo htmlspecialchars($servicio['titulo'] ?? '', ENT_QUOTES, 'UTF-8'); ?></h3>
-                                    <a href="<?php echo htmlspecialchars(project_url('contacto'), ENT_QUOTES, 'UTF-8'); ?>" class="btn btn-outline-light btn-sm rounded-2 service-card-link"><?php echo htmlspecialchars($servicio['boton'] ?? 'Más información', ENT_QUOTES, 'UTF-8'); ?></a>
+                                    <h3><?php echo htmlspecialchars($listado['titulo'] ?? ($servicio['titulo'] ?? ''), ENT_QUOTES, 'UTF-8'); ?></h3>
+                                    <?php if (!empty($listado['resumen'])): ?>
+                                        <p class="mb-2 small text-white-50"><?php echo htmlspecialchars($listado['resumen'], ENT_QUOTES, 'UTF-8'); ?></p>
+                                    <?php endif; ?>
+                                    <a href="<?php echo htmlspecialchars($serviceUrl, ENT_QUOTES, 'UTF-8'); ?>" class="btn btn-outline-light btn-sm rounded-2 service-card-link"><?php echo htmlspecialchars($listado['boton'] ?? ($servicio['boton'] ?? 'Más información'), ENT_QUOTES, 'UTF-8'); ?></a>
                                 </div>
+                                <a href="<?php echo htmlspecialchars($serviceUrl, ENT_QUOTES, 'UTF-8'); ?>" class="stretched-link" aria-label="Ver detalle de <?php echo htmlspecialchars($listado['titulo'] ?? ($servicio['titulo'] ?? 'servicio'), ENT_QUOTES, 'UTF-8'); ?>"></a>
                             </div>
                         </article>
                     </div>

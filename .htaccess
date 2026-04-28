@@ -1,4 +1,5 @@
 RewriteEngine On
+Options -MultiViews
 RewriteBase /proyectosgemini/demomedicina3/
 
 RewriteCond %{REQUEST_FILENAME} !-f
@@ -6,5 +7,7 @@ RewriteCond %{REQUEST_FILENAME} !-d
 RewriteRule ^$ index.php [L]
 RewriteRule ^inicio/?$ index.php [L]
 RewriteRule ^nosotros/?$ nosotros.php [L]
+RewriteRule ^servicio/([^/]+)/?$ servicio.php?slug=$1 [L,QSA]
+RewriteRule ^servicios/([^/]+)/?$ servicio.php?slug=$1 [L,QSA]
 RewriteRule ^servicios/?$ servicios.php [L]
 RewriteRule ^contacto/?$ contacto.php [L]
