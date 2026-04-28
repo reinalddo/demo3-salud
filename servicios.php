@@ -42,7 +42,7 @@ include 'includes/header.php';
                         $sourceName = pathinfo((string) ($servicio['_source'] ?? ''), PATHINFO_FILENAME);
                         $slug = strtolower(trim((string) preg_replace('/[^a-z0-9]+/i', '-', $sourceName), '-'));
                     }
-                    $serviceUrl = $slug !== '' ? project_url('servicio.php?slug=' . rawurlencode($slug)) : project_url('servicios.php');
+                    $serviceUrl = $slug !== '' ? project_url('servicio/' . rawurlencode($slug)) : project_url('servicios');
                     ?>
                     <div class="col-12 col-sm-6 col-xl-4" data-aos="zoom-in" data-aos-delay="<?php echo (int) (($index + 1) * 80); ?>">
                         <article class="service-card service-card-overlay h-100">

@@ -1,6 +1,5 @@
 RewriteEngine On
 Options -MultiViews
-RewriteBase /proyectosgemini/demomedicina3/
 
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d

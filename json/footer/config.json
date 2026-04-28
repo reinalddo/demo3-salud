@@ -20,10 +20,10 @@
     }
   },
   "enlaces": [
-    { "texto": "Inicio", "href": "index.php", "title": "Ir al inicio" },
-    { "texto": "Nosotros", "href": "nosotros.php", "title": "Conócenos" },
-    { "texto": "Servicios", "href": "servicios.php", "title": "Ver servicios" },
-    { "texto": "Contacto", "href": "contacto.php", "title": "Contáctanos" }
+    { "texto": "Inicio", "href": "./", "title": "Ir al inicio" },
+    { "texto": "Nosotros", "href": "nosotros", "title": "Conócenos" },
+    { "texto": "Servicios", "href": "servicios", "title": "Ver servicios" },
+    { "texto": "Contacto", "href": "contacto", "title": "Contáctanos" }
   ],
   "social": [
     { "red": "facebook", "href": "https://facebook.com", "title": "Facebook", "target": "_blank" },
