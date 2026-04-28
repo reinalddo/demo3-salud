@@ -1,40 +1,64 @@
 {
-  "pageTitle": "Contacto - Terapia Celular Peru",
+  "pageTitle": "Contacto - Terapia Celular Perú",
   "hero": {
     "titulo": "Contacto",
-    "texto": "Escribenos para coordinar tu valoracion o resolver dudas sobre nuestros tratamientos.",
-    "imagen": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1f?auto=format&fit=crop&w=1200&q=80"
-  },
-  "canales": [
-    {
-      "titulo": "Telefono",
-      "texto": "+51 999 111 222",
-      "href": "tel:+51999111222",
-      "icono": "bi bi-telephone"
+    "subtitulo": "Home / Contacto",
+    "detalleIzquierdo": {
+      "url": "http://localhost/proyectosgemini/demomedicina2/assets/img/services/service1.jpg",
+      "alt": "Mascarilla médica"
     },
-    {
-      "titulo": "Correo",
-      "texto": "contacto@terapiacelularperu.com",
-      "href": "mailto:contacto@terapiacelularperu.com",
-      "icono": "bi bi-envelope"
-    },
-    {
-      "titulo": "WhatsApp",
-      "texto": "Escribenos ahora",
-      "href": {
-        "tipo": "whatsapp",
-        "mensaje": "Hola, deseo mas informacion sobre terapia celular."
-      },
-      "icono": "bi bi-whatsapp"
+    "detalleDerecho": {
+      "url": "http://localhost/proyectosgemini/demomedicina2/assets/img/services/service2.jpg",
+      "alt": "Estetoscopio médico"
     }
-  ],
-  "mapa": {
-    "src": "https://www.google.com/maps?q=Lima+Peru&output=embed",
-    "title": "Mapa de ubicacion",
-    "alto": 320
   },
-  "formulario": {
-    "titulo": "Mensaje rapido",
-    "boton": "Enviar por WhatsApp"
-  }
+  "intro": {
+    "titulo": "Estamos en contacto siempre."
+  },
+  "contacto": {
+    "direccionLabel": "Nuestra dirección",
+    "datosLabel": "Datos de contacto",
+    "direccion": "Av. José Pardo N°601, Of. 702, Miraflores - Lima",
+    "horario": "Lunes - Sábado 9:30 - 18:00",
+    "canales": [
+      {
+        "titulo": "Teléfono",
+        "texto": "+51 996 143 830 / (01) 766-0877",
+        "href": "tel:+51996143830",
+        "icono": "bi bi-telephone"
+      },
+      {
+        "titulo": "Correo",
+        "texto": "contacto@terapiacelularperu.com",
+        "href": "mailto:contacto@terapiacelularperu.com",
+        "icono": "bi bi-envelope"
+      }
+    ]
+  },
+  "mapa": {
+    "src": "https://www.google.com/maps?q=Av.+Jos%C3%A9+Pardo+601+Miraflores+Lima&output=embed",
+    "title": "Mapa de ubicación"
+  },
+  "beneficios": [
+    {
+      "icono": "bi bi-currency-exchange",
+      "titulo": "Citas online",
+      "texto": "Realiza tu cita en línea"
+    },
+    {
+      "icono": "bi bi-headset",
+      "titulo": "Atención virtual 24/7",
+      "texto": "Te atendemos siempre"
+    },
+    {
+      "icono": "bi bi-shield-check",
+      "titulo": "Pagos seguros",
+      "texto": "Cualquier método de pago"
+    },
+    {
+      "icono": "bi bi-emoji-smile",
+      "titulo": "100 % satisfacción",
+      "texto": "Recibe la mejor atención"
+    }
+  ]
 }
